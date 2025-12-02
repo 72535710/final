@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta - Frutos Disecados</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar Cliente -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="cliente.html">Frutos Disecados Premium</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="cliente.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cliente-productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cliente-pedidos.html">Mis Pedidos</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <span class="navbar-text me-3">
+                        👋 Hola, <span id="userEmail">Cliente</span>
+                    </span>
+                    <button class="btn btn-outline-light btn-sm" onclick="cerrarSesion()">
+                        Cerrar Sesión
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Bienvenida -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h1>Bienvenido a tu cuenta</h1>
+            <p class="lead">Realiza tus compras y revisa tus pedidos</p>
+        </div>
+    </section>
+
+    <!-- Acciones Rápidas -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <div class="display-4 text-primary">🛒</div>
+                            <h5 class="card-title">Comprar Productos</h5>
+                            <p class="card-text">Explora nuestro catálogo y realiza tus compras</p>
+                            <a href="cliente-productos.html" class="btn btn-primary">Ir a Comprar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <div class="display-4 text-success">📦</div>
+                            <h5 class="card-title">Mis Pedidos</h5>
+                            <p class="card-text">Revisa el estado de tus pedidos anteriores</p>
+                            <a href="cliente-pedidos.html" class="btn btn-success">Ver Pedidos</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <div class="display-4 text-info">👤</div>
+                            <h5 class="card-title">Mi Perfil</h5>
+                            <p class="card-text">Gestiona tu información personal</p>
+                            <button class="btn btn-info" onclick="verPerfil()">Ver Perfil</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pedidos Recientes -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mb-4">Mis Pedidos Recientes</h3>
+            <div class="card">
+                <div class="card-body">
+                    <div id="pedidosCliente" class="text-center text-muted py-4">
+                        Cargando tus pedidos...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="cliente.js"></script>
+</body>
+</html>
